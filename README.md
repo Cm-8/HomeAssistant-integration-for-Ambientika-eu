@@ -120,6 +120,24 @@ The Marketplace uninstalls an integration only together with its setup, and Home
 
 The entities come back with their entity IDs and with the names, icons, areas and labels you gave them, so dashboards and automations keep working. Two units that carry the same name in the Ambientika app get new entities, apart from the climate entity.
 
+## Floor plan with live airflow on your dashboard
+
+[![Ambientika web app: the air moving through your own floor plan](https://app.ambientika.it/static/mk/webapp-hero-en-v195.jpg)](https://app.ambientika.it/demo?lang=en)
+
+The free [Ambientika web app](https://app.ambientika.it) shows the units on your own floor plan, with the air moving between them in the rhythm of heat recovery, and the NeuraCell-X cockpit for radon and dew point. It signs in with the same Ambientika account. The view can stand on a Home Assistant dashboard as a tile:
+
+1. In the web app open **Settings → As a tile in your smart home** and create the link. The link shows the view without sign-in and is view only: nothing can be operated through it. Whoever knows the link sees the view, so use it on your own dashboard only; you can make a new link or switch it off at any time.
+2. In Home Assistant add a **Webpage** card with that link:
+
+   ```yaml
+   type: iframe
+   url: https://app.ambientika.it/e/YOUR-LINK?show=plan
+   ```
+
+`?show=plan` shows the floor plan only, `?show=nc` NeuraCell-X only; without it the tile shows both. Add `&lang=de` (or `en`, `it`, `fr`, …) to set the language.
+
+No units yet? Try the [demo](https://app.ambientika.it/demo?lang=en), or watch the air move through your own floor plan in the [ventilation planner](https://app.ambientika.it/planer?lang=en) – both without sign-up.
+
 ## Support
 
 - Bugs and feature requests: [GitHub issues](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/issues)
