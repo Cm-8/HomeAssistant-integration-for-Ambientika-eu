@@ -1,3 +1,5 @@
+🌐 **EN** · [DE](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.de.md) · [IT](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.it.md) · [FR](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.fr.md) · [ES](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.es.md) · [NL](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.nl.md) · [PL](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.pl.md) · [PT](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.pt.md) · [SV](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.sv.md) · [DA](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.da.md) · [CS](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.cs.md) · [SL](https://github.com/ambientika-eu/HomeAssistant-integration-for-Ambientika/blob/main/README.sl.md)
+
 # Ambientika for Home Assistant
 
 Official Home Assistant integration for **Ambientika** decentralised ventilation units with heat recovery.
@@ -119,6 +121,12 @@ The Marketplace uninstalls an integration only together with its setup, and Home
 3. Choose **Set up** and sign in with the same e-mail address and password as in the Ambientika app.
 
 The entities come back with their entity IDs and with the names, icons, areas and labels you gave them, so dashboards and automations keep working. Two units that carry the same name in the Ambientika app get new entities, apart from the climate entity.
+
+## With or without the cloud
+
+The integration reads and controls the units through the Ambientika cloud, with the same account as the Ambientika app. Home Assistant needs an internet connection for it.
+
+For power users who want to be independent of our servers there is the [Ambientika Local App](https://github.com/ambientika-eu/ambientika-local-app): in its local mode the units talk directly to your home server, entirely without the cloud. In Home Assistant the units then appear through MQTT, with the same entities as with the add-on Ambientika MQTT Bridge (`HA_DISCOVERY_PROFILE=addon`).
 
 ## Floor plan with live airflow on your dashboard
 
