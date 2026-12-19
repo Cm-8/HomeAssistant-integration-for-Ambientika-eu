@@ -1,8 +1,16 @@
 # Changelog
 
-## Unreleased
+## 1.6.1 – 2026-12-19
+
+Climate entity
+
+- The climate entity no longer reports an HVAC action. It only repeated the HVAC mode (off / fan), so the tile card showed both, for example "Fan (Fan only) - Auto". Thanks to @Cm-8 (#1).
+
+Texts
 
 - Radon option text (11 languages): NeuraCell-X now "controls the fans so that an overpressure zone builds up in the room" – same wording as website and web app, without mode, fan step or priority.
+
+Entities, entity IDs and unique IDs are unchanged. An automation or card that reads the attribute `hvac_action` of the climate entity no longer gets a value; use the HVAC mode or the "Mode" select instead. Going back to 1.6.0 is possible at any time.
 
 ## 1.6.0 – 2026-11-23
 
