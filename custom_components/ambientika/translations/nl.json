@@ -256,9 +256,9 @@
       "humidity_level": {
         "name": "Vochtigheidsniveau",
         "state": {
-          "dry": "Droog",
-          "normal": "Normaal",
-          "moist": "Vochtig"
+          "dry": "Droog (40 %)",
+          "normal": "Normaal (60 %)",
+          "moist": "Vochtig (75 %)"
         }
       },
       "light_sensor_level": {
@@ -392,9 +392,9 @@
       "humidity_level": {
         "name": "Vochtigheidsniveau",
         "state": {
-          "dry": "Droog",
-          "normal": "Normaal",
-          "moist": "Vochtig"
+          "dry": "Droog (40 %)",
+          "normal": "Normaal (60 %)",
+          "moist": "Vochtig (75 %)"
         }
       },
       "light_sensor_level": {

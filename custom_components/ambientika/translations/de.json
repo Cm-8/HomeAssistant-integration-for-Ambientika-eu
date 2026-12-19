@@ -256,9 +256,9 @@
       "humidity_level": {
         "name": "Feuchtestufe",
         "state": {
-          "dry": "Trocken",
-          "normal": "Normal",
-          "moist": "Feucht"
+          "dry": "Trocken (40 %)",
+          "normal": "Normal (60 %)",
+          "moist": "Feucht (75 %)"
         }
       },
       "light_sensor_level": {
@@ -392,9 +392,9 @@
       "humidity_level": {
         "name": "Feuchtestufe",
         "state": {
-          "dry": "Trocken",
-          "normal": "Normal",
-          "moist": "Feucht"
+          "dry": "Trocken (40 %)",
+          "normal": "Normal (60 %)",
+          "moist": "Feucht (75 %)"
         }
       },
       "light_sensor_level": {

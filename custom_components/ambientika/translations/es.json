@@ -256,9 +256,9 @@
       "humidity_level": {
         "name": "Nivel de humedad",
         "state": {
-          "dry": "Seco",
-          "normal": "Normal",
-          "moist": "Húmedo"
+          "dry": "Seco (40 %)",
+          "normal": "Normal (60 %)",
+          "moist": "Húmedo (75 %)"
         }
       },
       "light_sensor_level": {
@@ -392,9 +392,9 @@
       "humidity_level": {
         "name": "Nivel de humedad",
         "state": {
-          "dry": "Seco",
-          "normal": "Normal",
-          "moist": "Húmedo"
+          "dry": "Seco (40 %)",
+          "normal": "Normal (60 %)",
+          "moist": "Húmedo (75 %)"
         }
       },
       "light_sensor_level": {

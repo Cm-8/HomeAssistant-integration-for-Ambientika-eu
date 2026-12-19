@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Humidity level (11 languages): the select and the sensor show the threshold of the humidity alarm with each level – Dry (40 %), Normal (60 %), Moist (75 %). Only the texts change; the states `dry`, `normal` and `moist` stay the same, so automations are not affected (#3).
+
 ## 1.6.1 – 2026-12-19
 
 Climate entity
