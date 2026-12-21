@@ -55,7 +55,7 @@
           "temperature_avg_hysteresis": "In °C. 0 = nessuna.",
           "temperature_avg_hysteresis_devices": "Per esempio: Camera=0.3",
           "temperature_avg_window_min": "In minuti. 0 = la stessa finestra dell'umidità.",
-          "slave_filter_soft_reset": "Uno Slave ha un proprio contatore del filtro che il cloud non può azzerare. Con questa opzione il reset del filtro registra la manutenzione: lo stato del filtro indica buono, il valore dell'unità resta visibile come stato filtro grezzo.",
+          "slave_filter_soft_reset": "Uno Slave ha un proprio contatore del filtro che il cloud non può azzerare. Con questa opzione il reset del filtro registra la manutenzione: lo stato del filtro indica buono, il valore comunicato dall'unità resta visibile in Stato filtro dell'unità.",
           "filter_ack_ttl_days": "Dopo tanti giorni viene mostrato di nuovo lo stato del filtro dell'unità stessa."
         }
       },
@@ -202,7 +202,7 @@
         "name": "Umidità (media)"
       },
       "filter_status_raw": {
-        "name": "Stato filtro grezzo",
+        "name": "Stato filtro dell'unità",
         "state": {
           "bad": "Scarso",
           "medium": "Medio",
@@ -227,7 +227,7 @@
         }
       },
       "operating_mode_raw": {
-        "name": "Modalità grezzo",
+        "name": "Modalità dell'unità",
         "state": {
           "smart": "Smart",
           "auto": "Auto",
@@ -306,13 +306,13 @@
         "name": "Stato filtro (numero)"
       },
       "filter_status_raw_num": {
-        "name": "Stato filtro grezzo (numero)"
+        "name": "Stato filtro dell'unità (numero)"
       },
       "operating_mode_num": {
         "name": "Modalità (numero)"
       },
       "operating_mode_raw_num": {
-        "name": "Modalità grezzo (numero)"
+        "name": "Modalità dell'unità (numero)"
       },
       "last_operating_mode_num": {
         "name": "Ultima modalità (numero)"
@@ -327,7 +327,7 @@
         "name": "Sensibilità sensore crepuscolare (numero)"
       },
       "humidity_raw": {
-        "name": "Umidità grezzo"
+        "name": "Umidità dell'unità"
       },
       "filter_reset_status": {
         "name": "Stato reset filtro",
